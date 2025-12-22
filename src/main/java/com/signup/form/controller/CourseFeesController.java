@@ -16,4 +16,9 @@ public class CourseFeesController {
         String msg = courseFeePayment.pay();  // ambiguity occurs and will solve that by making @priority
         return ResponseEntity.ok(msg);
     }
+
+    @GetMapping("/hello")
+    public String helloWorld(){
+        return "Welcome Bharat";
+    }
 }
